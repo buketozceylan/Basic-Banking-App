@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="admin/admin.csproj" />
+  <Project Path="BankingApp/BankingApp.csproj" />
+  <Project Path="LogProcess/LogProcess.csproj" />
+  <Project Path="user/Process.csproj" />
+</Solution>
